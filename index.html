@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>前端工作台 · 常用站点</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='5' fill='%23f4f1ea'/><rect x='4' y='4' width='7' height='7' rx='1.5' fill='%23191713'/><rect x='13' y='4' width='7' height='7' rx='1.5' fill='%23191713'/><rect x='4' y='13' width='7' height='7' rx='1.5' fill='%23191713'/><rect x='13' y='13' width='7' height='7' rx='1.5' fill='%23c8402a'/></svg>" />
+  <script>
+    // 先定主题，避免刷新时闪白
+    (function () {
+      try {
+        var t = localStorage.getItem('fb-theme')
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.theme = t
+      } catch (e) {}
+    })()
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
