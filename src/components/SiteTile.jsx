@@ -17,6 +17,10 @@ const MONO_ICONS = [
   'codesandbox',
   'angular',
   'radixui',
+  'quasar',
+  'swr',
+  'heroui',
+  'expo',
 ]
 
 export default function SiteTile({ site }) {
