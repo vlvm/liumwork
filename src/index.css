@@ -1,7 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
 /* 主题切换由 html[data-theme] 控制，替换默认的 prefers-color-scheme 暗色变体 */
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* skill 规定的基础动效曲线与时长 */
+:root {
+  --ease-base: cubic-bezier(0.22, 1, 0.36, 1);
+}
 
 :root {
   --paper: #f4f1ea;
@@ -40,8 +46,8 @@
   --color-line-2: var(--line-2);
   --color-accent: var(--accent);
 
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
-  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Code", Consolas, "Liberation Mono", monospace;
+  --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Code", Consolas, "Liberation Mono", monospace;
 }
 
 @layer base {
@@ -69,7 +75,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
   }
 }

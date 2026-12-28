@@ -68,7 +68,7 @@ export default function App() {
           <Section key={group.name} name={group.name} en={group.en} items={group.items} />
         ))}
         {groups.length === 0 && (
-          <div className="pt-20 pb-10 text-center font-mono text-xs text-ink-3">
+          <div className="pt-20 pb-10 text-center font-mono text-sm text-ink-3">
             没有匹配的站点 —— 换个关键词试试
           </div>
         )}
