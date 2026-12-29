@@ -1,11 +1,12 @@
 import { useCallback, useState } from 'react'
 
 const STORAGE_KEY = 'fb-theme'
+const DEFAULT_THEME = 'dark' // 深色科技感为默认主题
 
 function readInitialTheme() {
   const current = document.documentElement.dataset.theme
   if (current === 'dark' || current === 'light') return current
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  return DEFAULT_THEME
 }
 
 export default function useTheme() {

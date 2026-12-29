@@ -1,6 +1,6 @@
 export default function Footer({ shown, total, filtering }) {
   return (
-    <footer className="mt-11 border-t border-line">
+    <footer className="mt-12 border-t border-line">
       <div className="mx-auto flex w-full max-w-[1180px] flex-wrap items-center justify-between gap-x-5 gap-y-2 px-8 pt-4 pb-11 font-mono text-xs tracking-[.03em] text-ink-3 max-[760px]:px-5 max-[760px]:pb-9">
         <span>
           {filtering
@@ -9,11 +9,11 @@ export default function Footer({ shown, total, filtering }) {
         </span>
         <span>
           按{' '}
-          <kbd className="rounded-sm border border-line-2 px-1.5 py-px font-mono text-xs text-ink-2">
+          <kbd className="rounded-md border border-line-2 px-1.5 py-px font-mono text-xs text-ink-2">
             /
           </kbd>{' '}
           搜索 ·{' '}
-          <kbd className="rounded-sm border border-line-2 px-1.5 py-px font-mono text-xs text-ink-2">
+          <kbd className="rounded-md border border-line-2 px-1.5 py-px font-mono text-xs text-ink-2">
             Esc
           </kbd>{' '}
           清空 · 图标均为本地文件

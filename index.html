@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="light">
+<html lang="zh-CN" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>前端工作台 · 常用站点</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='5' fill='%23f4f1ea'/><rect x='4' y='4' width='7' height='7' rx='1.5' fill='%23191713'/><rect x='13' y='4' width='7' height='7' rx='1.5' fill='%23191713'/><rect x='4' y='13' width='7' height='7' rx='1.5' fill='%23191713'/><rect x='13' y='13' width='7' height='7' rx='1.5' fill='%23c8402a'/></svg>" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='5' fill='%230a0b10'/><rect x='4' y='4' width='7' height='7' rx='1.5' fill='%23e8eaf2'/><rect x='13' y='4' width='7' height='7' rx='1.5' fill='%236e8bff'/><rect x='4' y='13' width='7' height='7' rx='1.5' fill='%236e8bff' opacity='0.5'/><rect x='13' y='13' width='7' height='7' rx='1.5' fill='%2322d3ee'/></svg>" />
   <script>
-    // 先定主题，避免刷新时闪白
+    // 先定主题，避免刷新时闪白；默认深色
     (function () {
       try {
         var t = localStorage.getItem('fb-theme')
-        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        if (!t) t = 'dark'
         document.documentElement.dataset.theme = t
       } catch (e) {}
     })()

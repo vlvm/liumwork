@@ -1,7 +1,7 @@
 // 站点数据
 // icon: public/icons 下的文件名；mark + color: 没有官方 SVG 的站点用字母方块代替（1~2 个字符）
-// 分区顺序：AI → Vue 生态 → React 生态 → 通用主题；每个分区内国内站点在前
-export const GROUPS = [
+// 工作台分区顺序：AI → Vue 生态 → React 生态 → 通用主题；每个分区内国内站点在前
+export const WORKBENCH_GROUPS = [
   {
     name: 'AI 搜索 · 对话',
     en: 'AI Search & Chat',
@@ -205,4 +205,25 @@ export const GROUPS = [
   },
 ]
 
-export const TOTAL = GROUPS.reduce((n, g) => n + g.items.length, 0)
+// 视频 · 娱乐分区：非开发类站点，国内站点在前、国外在后
+const LINKS_GROUPS = [
+  {
+    name: '视频 · 娱乐',
+    en: 'Video & Entertainment',
+    items: [
+      { name: '哔哩哔哩', host: 'bilibili.com', url: 'https://www.bilibili.com', mark: 'B', color: '#00A1D6', kw: 'b站 视频 动漫 番剧 直播 国内' },
+      { name: '抖音', host: 'douyin.com', url: 'https://www.douyin.com', mark: '抖', color: '#161823', kw: '短视频 直播 国内' },
+      { name: '斗鱼直播', host: 'douyu.com', url: 'https://www.douyu.com', mark: '鱼', color: '#FF7A1B', kw: '直播 游戏 国内' },
+      { name: '虎牙直播', host: 'huya.com', url: 'https://www.huya.com', mark: '虎', color: '#00C4B6', kw: '直播 游戏 国内' },
+      { name: '小红书', host: 'xiaohongshu.com', url: 'https://www.xiaohongshu.com', mark: '红', color: '#FF2442', kw: '笔记 种草 生活 国内' },
+      { name: '网易云音乐', host: 'music.163.com', url: 'https://music.163.com', mark: '云', color: '#C20C0C', kw: '音乐 歌单 国内' },
+      { name: 'Twitch', host: 'twitch.tv', url: 'https://www.twitch.tv', mark: 'T', color: '#9146FF', kw: '直播 游戏 国外' },
+      { name: 'YouTube', host: 'youtube.com', url: 'https://www.youtube.com', mark: 'Y', color: '#FF0000', kw: '视频 国外' },
+    ],
+  },
+]
+
+// 全部站点分区（开发类 + 娱乐类合并为单一列表）
+export const ALL_GROUPS = [...WORKBENCH_GROUPS, ...LINKS_GROUPS]
+
+export const TOTAL = ALL_GROUPS.reduce((n, g) => n + g.items.length, 0)
